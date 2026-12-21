@@ -1,5 +1,7 @@
 # Newsletter Lab · 2027年1月号
 
+**[GitHub Pagesで5つの実験を体験する](https://sssshun664.github.io/2027-newsletter-lab/)**
+
 ブラウザーで index.html を開くと、5つの実験を体験できます。外部通信は出典をクリックした時だけです。単一HTML版は画像も内包しています。入力した情報の送信やオンライン推論はありません。
 
 ## 15分の勉強会
